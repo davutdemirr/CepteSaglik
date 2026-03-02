@@ -1,0 +1,557 @@
+[
+    {
+        "diplomaNo": "TR-10001-2015",
+        "ad": "Mehmet",
+        "soyad": "Yılmaz",
+        "unvan": "Uzman",
+        "uzmanlik": "Kardiyoloji",
+        "mezunOlduguOkul": "İstanbul Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2010,
+        "telefon": "0532 111 2233"
+    },
+    {
+        "diplomaNo": "TR-10002-2012",
+        "ad": "Ayşe",
+        "soyad": "Demir",
+        "unvan": "Doçent",
+        "uzmanlik": "Nöroloji",
+        "mezunOlduguOkul": "Hacettepe Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2007,
+        "telefon": "0533 222 3344"
+    },
+    {
+        "diplomaNo": "TR-10003-2010",
+        "ad": "Ali",
+        "soyad": "Kaya",
+        "unvan": "Profesör",
+        "uzmanlik": "Genel Cerrahi",
+        "mezunOlduguOkul": "Ankara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2005,
+        "telefon": "0534 333 4455"
+    },
+    {
+        "diplomaNo": "TR-10004-2018",
+        "ad": "Fatma",
+        "soyad": "Şahin",
+        "unvan": "Uzman",
+        "uzmanlik": "Pediatri",
+        "mezunOlduguOkul": "Ege Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2013,
+        "telefon": "0535 444 5566"
+    },
+    {
+        "diplomaNo": "TR-10005-2016",
+        "ad": "Ahmet",
+        "soyad": "Öztürk",
+        "unvan": "Uzman",
+        "uzmanlik": "Ortopedi",
+        "mezunOlduguOkul": "Gazi Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2011,
+        "telefon": "0536 555 6677"
+    },
+    {
+        "diplomaNo": "TR-10006-2014",
+        "ad": "Zeynep",
+        "soyad": "Arslan",
+        "unvan": "Doçent",
+        "uzmanlik": "Dahiliye",
+        "mezunOlduguOkul": "Marmara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2008,
+        "telefon": "0537 666 7788"
+    },
+    {
+        "diplomaNo": "TR-10007-2019",
+        "ad": "Mustafa",
+        "soyad": "Çelik",
+        "unvan": "Uzman",
+        "uzmanlik": "Göz Hastalıkları",
+        "mezunOlduguOkul": "Dokuz Eylül Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2014,
+        "telefon": "0538 777 8899"
+    },
+    {
+        "diplomaNo": "TR-10008-2011",
+        "ad": "Elif",
+        "soyad": "Yıldız",
+        "unvan": "Profesör",
+        "uzmanlik": "Kadın Hastalıkları",
+        "mezunOlduguOkul": "İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi",
+        "mezuniyetYili": 2004,
+        "telefon": "0539 888 9900"
+    },
+    {
+        "diplomaNo": "TR-10009-2017",
+        "ad": "Hasan",
+        "soyad": "Kurt",
+        "unvan": "Uzman",
+        "uzmanlik": "Üroloji",
+        "mezunOlduguOkul": "Çukurova Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2012,
+        "telefon": "0541 999 0011"
+    },
+    {
+        "diplomaNo": "TR-10010-2013",
+        "ad": "Selin",
+        "soyad": "Aydın",
+        "unvan": "Uzman",
+        "uzmanlik": "Dermatoloji",
+        "mezunOlduguOkul": "Uludağ Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2009,
+        "telefon": "0542 101 1122"
+    },
+    {
+        "diplomaNo": "TR-10011-2015",
+        "ad": "Burak",
+        "soyad": "Koç",
+        "unvan": "Doçent",
+        "uzmanlik": "Psikiyatri",
+        "mezunOlduguOkul": "Hacettepe Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2008,
+        "telefon": "0543 202 2233"
+    },
+    {
+        "diplomaNo": "TR-10012-2020",
+        "ad": "Deniz",
+        "soyad": "Özkan",
+        "unvan": "Uzman",
+        "uzmanlik": "KBB",
+        "mezunOlduguOkul": "Akdeniz Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2015,
+        "telefon": "0544 303 3344"
+    },
+    {
+        "diplomaNo": "TR-10013-2016",
+        "ad": "Can",
+        "soyad": "Yavuz",
+        "unvan": "Profesör",
+        "uzmanlik": "Kardiyoloji",
+        "mezunOlduguOkul": "İstanbul Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2006,
+        "telefon": "0545 404 4455"
+    },
+    {
+        "diplomaNo": "TR-10014-2018",
+        "ad": "Esra",
+        "soyad": "Polat",
+        "unvan": "Uzman",
+        "uzmanlik": "Nöroloji",
+        "mezunOlduguOkul": "Ege Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2013,
+        "telefon": "0546 505 5566"
+    },
+    {
+        "diplomaNo": "TR-10015-2014",
+        "ad": "Emre",
+        "soyad": "Güneş",
+        "unvan": "Uzman",
+        "uzmanlik": "Ortopedi",
+        "mezunOlduguOkul": "Gazi Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2011,
+        "telefon": "0547 606 6677"
+    },
+    {
+        "diplomaNo": "TR-10016-2019",
+        "ad": "Merve",
+        "soyad": "Aksoy",
+        "unvan": "Uzman",
+        "uzmanlik": "Pediatri",
+        "mezunOlduguOkul": "Marmara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2014,
+        "telefon": "0548 707 7788"
+    },
+    {
+        "diplomaNo": "TR-10017-2012",
+        "ad": "Kerem",
+        "soyad": "Erdoğan",
+        "unvan": "Doçent",
+        "uzmanlik": "Genel Cerrahi",
+        "mezunOlduguOkul": "Ankara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2007,
+        "telefon": "0549 808 8899"
+    },
+    {
+        "diplomaNo": "TR-10018-2017",
+        "ad": "Gizem",
+        "soyad": "Taş",
+        "unvan": "Uzman",
+        "uzmanlik": "Dahiliye",
+        "mezunOlduguOkul": "Dokuz Eylül Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2012,
+        "telefon": "0531 909 9900"
+    },
+    {
+        "diplomaNo": "TR-10019-2015",
+        "ad": "Oğuz",
+        "soyad": "Kılıç",
+        "unvan": "Uzman",
+        "uzmanlik": "Göz Hastalıkları",
+        "mezunOlduguOkul": "Çukurova Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2010,
+        "telefon": "0532 110 0011"
+    },
+    {
+        "diplomaNo": "TR-10020-2013",
+        "ad": "Ceren",
+        "soyad": "Bulut",
+        "unvan": "Profesör",
+        "uzmanlik": "Kadın Hastalıkları",
+        "mezunOlduguOkul": "Hacettepe Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2006,
+        "telefon": "0533 220 1122"
+    },
+    {
+        "diplomaNo": "TR-10021-2018",
+        "ad": "Barış",
+        "soyad": "Acar",
+        "unvan": "Uzman",
+        "uzmanlik": "Üroloji",
+        "mezunOlduguOkul": "Uludağ Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2013,
+        "telefon": "0534 330 2233"
+    },
+    {
+        "diplomaNo": "TR-10022-2016",
+        "ad": "Pınar",
+        "soyad": "Özdemir",
+        "unvan": "Uzman",
+        "uzmanlik": "Dermatoloji",
+        "mezunOlduguOkul": "Ege Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2011,
+        "telefon": "0535 440 3344"
+    },
+    {
+        "diplomaNo": "TR-10023-2014",
+        "ad": "Cem",
+        "soyad": "Yalçın",
+        "unvan": "Doçent",
+        "uzmanlik": "Psikiyatri",
+        "mezunOlduguOkul": "İstanbul Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2009,
+        "telefon": "0536 550 4455"
+    },
+    {
+        "diplomaNo": "TR-10024-2019",
+        "ad": "Aslı",
+        "soyad": "Tekin",
+        "unvan": "Uzman",
+        "uzmanlik": "KBB",
+        "mezunOlduguOkul": "Gazi Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2014,
+        "telefon": "0537 660 5566"
+    },
+    {
+        "diplomaNo": "TR-10025-2011",
+        "ad": "Serkan",
+        "soyad": "Çakır",
+        "unvan": "Profesör",
+        "uzmanlik": "Kardiyoloji",
+        "mezunOlduguOkul": "Ankara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2005,
+        "telefon": "0538 770 6677"
+    },
+    {
+        "diplomaNo": "TR-10026-2017",
+        "ad": "Begüm",
+        "soyad": "Şen",
+        "unvan": "Uzman",
+        "uzmanlik": "Nöroloji",
+        "mezunOlduguOkul": "Marmara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2012,
+        "telefon": "0539 880 7788"
+    },
+    {
+        "diplomaNo": "TR-10027-2015",
+        "ad": "Tolga",
+        "soyad": "Aslan",
+        "unvan": "Uzman",
+        "uzmanlik": "Ortopedi",
+        "mezunOlduguOkul": "Dokuz Eylül Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2010,
+        "telefon": "0541 990 8899"
+    },
+    {
+        "diplomaNo": "TR-10028-2020",
+        "ad": "Nihan",
+        "soyad": "Doğan",
+        "unvan": "Uzman",
+        "uzmanlik": "Pediatri",
+        "mezunOlduguOkul": "Hacettepe Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2015,
+        "telefon": "0542 100 9900"
+    },
+    {
+        "diplomaNo": "TR-10029-2013",
+        "ad": "Kaan",
+        "soyad": "Çetin",
+        "unvan": "Doçent",
+        "uzmanlik": "Genel Cerrahi",
+        "mezunOlduguOkul": "İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi",
+        "mezuniyetYili": 2008,
+        "telefon": "0543 211 0011"
+    },
+    {
+        "diplomaNo": "TR-10030-2018",
+        "ad": "Dilara",
+        "soyad": "Kara",
+        "unvan": "Uzman",
+        "uzmanlik": "Dahiliye",
+        "mezunOlduguOkul": "Çukurova Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2013,
+        "telefon": "0544 322 1122"
+    },
+    {
+        "diplomaNo": "TR-10031-2016",
+        "ad": "Murat",
+        "soyad": "Öz",
+        "unvan": "Uzman",
+        "uzmanlik": "Göz Hastalıkları",
+        "mezunOlduguOkul": "Uludağ Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2011,
+        "telefon": "0545 433 2233"
+    },
+    {
+        "diplomaNo": "TR-10032-2014",
+        "ad": "Tuğba",
+        "soyad": "Yurt",
+        "unvan": "Profesör",
+        "uzmanlik": "Kadın Hastalıkları",
+        "mezunOlduguOkul": "Ege Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2007,
+        "telefon": "0546 544 3344"
+    },
+    {
+        "diplomaNo": "TR-10033-2019",
+        "ad": "Onur",
+        "soyad": "Bayrak",
+        "unvan": "Uzman",
+        "uzmanlik": "Üroloji",
+        "mezunOlduguOkul": "Gazi Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2014,
+        "telefon": "0547 655 4455"
+    },
+    {
+        "diplomaNo": "TR-10034-2012",
+        "ad": "Seda",
+        "soyad": "Tunç",
+        "unvan": "Doçent",
+        "uzmanlik": "Dermatoloji",
+        "mezunOlduguOkul": "Ankara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2007,
+        "telefon": "0548 766 5566"
+    },
+    {
+        "diplomaNo": "TR-10035-2017",
+        "ad": "Eren",
+        "soyad": "Ateş",
+        "unvan": "Uzman",
+        "uzmanlik": "Psikiyatri",
+        "mezunOlduguOkul": "Marmara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2012,
+        "telefon": "0549 877 6677"
+    },
+    {
+        "diplomaNo": "TR-10036-2015",
+        "ad": "İrem",
+        "soyad": "Yıldırım",
+        "unvan": "Uzman",
+        "uzmanlik": "KBB",
+        "mezunOlduguOkul": "Dokuz Eylül Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2010,
+        "telefon": "0531 988 7788"
+    },
+    {
+        "diplomaNo": "TR-10037-2020",
+        "ad": "Arda",
+        "soyad": "Bozkurt",
+        "unvan": "Uzman",
+        "uzmanlik": "Kardiyoloji",
+        "mezunOlduguOkul": "Hacettepe Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2015,
+        "telefon": "0532 109 8899"
+    },
+    {
+        "diplomaNo": "TR-10038-2013",
+        "ad": "Gamze",
+        "soyad": "Eren",
+        "unvan": "Profesör",
+        "uzmanlik": "Nöroloji",
+        "mezunOlduguOkul": "İstanbul Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2006,
+        "telefon": "0533 219 9900"
+    },
+    {
+        "diplomaNo": "TR-10039-2018",
+        "ad": "Alper",
+        "soyad": "Güler",
+        "unvan": "Uzman",
+        "uzmanlik": "Ortopedi",
+        "mezunOlduguOkul": "Çukurova Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2013,
+        "telefon": "0534 329 0011"
+    },
+    {
+        "diplomaNo": "TR-10040-2016",
+        "ad": "Ece",
+        "soyad": "Özkaya",
+        "unvan": "Uzman",
+        "uzmanlik": "Pediatri",
+        "mezunOlduguOkul": "Uludağ Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2011,
+        "telefon": "0535 439 1122"
+    },
+    {
+        "diplomaNo": "TR-10041-2014",
+        "ad": "Sinan",
+        "soyad": "Topal",
+        "unvan": "Doçent",
+        "uzmanlik": "Genel Cerrahi",
+        "mezunOlduguOkul": "Ege Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2009,
+        "telefon": "0536 549 2233"
+    },
+    {
+        "diplomaNo": "TR-10042-2019",
+        "ad": "Nazlı",
+        "soyad": "Çiftçi",
+        "unvan": "Uzman",
+        "uzmanlik": "Dahiliye",
+        "mezunOlduguOkul": "Gazi Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2014,
+        "telefon": "0537 659 3344"
+    },
+    {
+        "diplomaNo": "TR-10043-2011",
+        "ad": "Volkan",
+        "soyad": "Şimşek",
+        "unvan": "Profesör",
+        "uzmanlik": "Göz Hastalıkları",
+        "mezunOlduguOkul": "Ankara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2005,
+        "telefon": "0538 769 4455"
+    },
+    {
+        "diplomaNo": "TR-10044-2017",
+        "ad": "Burcu",
+        "soyad": "Koçak",
+        "unvan": "Uzman",
+        "uzmanlik": "Kadın Hastalıkları",
+        "mezunOlduguOkul": "Marmara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2012,
+        "telefon": "0539 879 5566"
+    },
+    {
+        "diplomaNo": "TR-10045-2015",
+        "ad": "Taner",
+        "soyad": "Demirci",
+        "unvan": "Uzman",
+        "uzmanlik": "Üroloji",
+        "mezunOlduguOkul": "Dokuz Eylül Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2010,
+        "telefon": "0541 989 6677"
+    },
+    {
+        "diplomaNo": "TR-10046-2020",
+        "ad": "Cansu",
+        "soyad": "Aydoğdu",
+        "unvan": "Uzman",
+        "uzmanlik": "Dermatoloji",
+        "mezunOlduguOkul": "Hacettepe Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2015,
+        "telefon": "0542 108 7788"
+    },
+    {
+        "diplomaNo": "TR-10047-2013",
+        "ad": "Yusuf",
+        "soyad": "Kaplan",
+        "unvan": "Doçent",
+        "uzmanlik": "Psikiyatri",
+        "mezunOlduguOkul": "İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi",
+        "mezuniyetYili": 2008,
+        "telefon": "0543 218 8899"
+    },
+    {
+        "diplomaNo": "TR-10048-2018",
+        "ad": "Melis",
+        "soyad": "Güven",
+        "unvan": "Uzman",
+        "uzmanlik": "KBB",
+        "mezunOlduguOkul": "Çukurova Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2013,
+        "telefon": "0544 328 9900"
+    },
+    {
+        "diplomaNo": "TR-10049-2016",
+        "ad": "Berk",
+        "soyad": "Yaman",
+        "unvan": "Uzman",
+        "uzmanlik": "Kardiyoloji",
+        "mezunOlduguOkul": "Uludağ Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2011,
+        "telefon": "0545 438 0011"
+    },
+    {
+        "diplomaNo": "TR-10050-2012",
+        "ad": "Duygu",
+        "soyad": "Özgür",
+        "unvan": "Profesör",
+        "uzmanlik": "Nöroloji",
+        "mezunOlduguOkul": "Ege Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2006,
+        "telefon": "0546 548 1122"
+    },
+    {
+        "diplomaNo": "TR-10051-2009",
+        "ad": "Mehmet",
+        "soyad": "Yilmaz",
+        "tcKimlikNo": "15987456320",
+        "unvan": "Prof. Dr.",
+        "uzmanlik": "Kardiyoloji",
+        "mezunOlduguOkul": "İstanbul Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2009,
+        "telefon": "0532 111 2244"
+    },
+    {
+        "diplomaNo": "TR-10052-2012",
+        "ad": "Ayse",
+        "soyad": "Demir",
+        "tcKimlikNo": "24681357994",
+        "unvan": "Doç. Dr.",
+        "uzmanlik": "Dahiliye",
+        "mezunOlduguOkul": "Hacettepe Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2012,
+        "telefon": "0533 222 3355"
+    },
+    {
+        "diplomaNo": "TR-10053-2016",
+        "ad": "Ahmet",
+        "soyad": "Kaya",
+        "tcKimlikNo": "36925814750",
+        "unvan": "Dr.",
+        "uzmanlik": "Nöroloji",
+        "mezunOlduguOkul": "Ankara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2016,
+        "telefon": "0534 333 4466"
+    },
+    {
+        "diplomaNo": "TR-10054-2014",
+        "ad": "Fatma",
+        "soyad": "Sahin",
+        "tcKimlikNo": "48159263716",
+        "unvan": "Op. Dr.",
+        "uzmanlik": "Ortopedi",
+        "mezunOlduguOkul": "Ege Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2014,
+        "telefon": "0535 444 5577"
+    },
+    {
+        "diplomaNo": "TR-10055-2017",
+        "ad": "Can",
+        "soyad": "Ozdemir",
+        "tcKimlikNo": "59372468116",
+        "unvan": "Dr.",
+        "uzmanlik": "Göz Hastalıkları",
+        "mezunOlduguOkul": "Marmara Üniversitesi Tıp Fakültesi",
+        "mezuniyetYili": 2017,
+        "telefon": "0536 555 6688"
+    }
+]

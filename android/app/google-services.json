@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076415426796",
+    "project_id": "ceptesaglik-c0061",
+    "storage_bucket": "ceptesaglik-c0061.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076415426796:android:b23678caf103f0fa4fb5c9",
+        "android_client_info": {
+          "package_name": "com.example.ceptesaglik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2-JfEWGew8E4ipqJ8dVl2tqShq2fpXwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
